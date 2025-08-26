@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme{
+    --color-cream: #F8E9DD;
+    --color-red: #EC755D;
+    --color-card-white: #FFFBF6;
+    --color-white: #FFFFFF;
+    --color-dark-brown: #382314;
+    --color-medium-brown: #92857A;
+    --color-cyan: #76B5BC;
+
+    --default-font-family: 'DM Sans Variable', sans-serif;
+}
+
+@layer base{
+    body{
+        @apply bg-cream min-h-screen flex flex-col justify-center items-center text-[1.125rem] text-medium-brown font-normal
+    }
+}
+
+@layer components{
+    .chart span{
+        display: none;
+    }
+    .chart:hover span{
+        display: block;
+    }
+}
